@@ -66,11 +66,11 @@ function isoDate(d: Date): string {
   return d.toISOString().slice(0, 10)
 }
 
-// A newsletter issue is for a month, not a day: the chip reads "August 2026",
-// the same label NewsletterNav gives it in the left-hand list. Local-time
-// month on a UTC-midnight date, as there.
-function issueMonth(d: Date): string {
-  return d.toLocaleDateString("en-GB", { month: "long", year: "numeric" })
+// A newsletter issue shows its send date in words ("17 November 2026"), the
+// same label NewsletterNav puts under its title in the left-hand list.
+// Local-time day on a UTC-midnight date, as there.
+function issueDate(d: Date): string {
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
 }
 
 export default ((opts?: Partial<ContentMetaOptions>) => {
@@ -108,7 +108,7 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
       chips.push(
         <span class="mr-chip">
           <time datetime={date.toISOString()}>
-            {type === "newsletter" ? issueMonth(date) : isoDate(date)}
+            {type === "newsletter" ? issueDate(date) : isoDate(date)}
           </time>
         </span>,
       )

@@ -5,23 +5,15 @@ import recentStyle from "./styles/recentNotes.scss"
 import style from "./styles/newsletterNav.scss"
 import { classNames } from "../util/lang"
 
-const MONTH_NAMES = [
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December",
-]
+// Issues go out when they're ready, not monthly, so each is labelled by its
+// title, with the send date (the frontmatter `date`) underneath. Local-time
+// day on a UTC-midnight date — see RecentlyAddedList.
+function issueDate(d: Date): string {
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
+}
 
 // Left-hand "Past issues" panel for the newsletter archive.
-// Lists every published newsletter (type: newsletter), most recent first, labelled by month.
+// Lists every published newsletter (type: newsletter), most recent first, labelled by title and send date.
 export default (() => {
   const NewsletterNav: QuartzComponent = ({
     fileData,
@@ -54,10 +46,7 @@ export default (() => {
         <ul class="recent-ul">
           {issues.map((f) => {
             const d = getDate(cfg, f)
-            // Local-time month labels on UTC-midnight dates — see RecentlyAddedList
-            const label = d
-              ? `${MONTH_NAMES[d.getMonth()]} ${d.getFullYear()}`
-              : simplifySlug(f.slug!)
+            const label = (f.frontmatter?.title as string | undefined) ?? simplifySlug(f.slug!)
             const isActive = simplifySlug(f.slug!) === currentSlug
             return (
               <li class={`recent-li${isActive ? " active" : ""}`}>
@@ -73,6 +62,11 @@ export default (() => {
                       </a>
                     </h3>
                   </div>
+                  {d && (
+                    <p class="meta">
+                      <time datetime={d.toISOString()}>{issueDate(d)}</time>
+                    </p>
+                  )}
                 </div>
               </li>
             )
