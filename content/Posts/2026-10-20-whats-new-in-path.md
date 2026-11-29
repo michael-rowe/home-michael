@@ -49,6 +49,6 @@ I'm looking for people who are happy to treat *Path* as a testing ground. There'
 
 ## Feedback that changes *Path* earns a year of the paid tier
 
-Everything in *Path* stays free while it's being tested, but I've started planning for what a paid tier of the app offers. This [post describing the tiers](https://pathcpd.com/blog/free-cpd-portfolio-career-tier) has more detail and includes the offer for testers: if your feedback leads to a change in *Path*, you'll get *Career*, the paid tier, free for a year after it launches and a lifetime discount after that.
+Everything in *Path* stays free while it's being tested, but I've started planning for what a paid tier of the app offers. This [post describing the tiers](https://pathcpd.com/blog/free-cpd-portfolio-atlas-tier) has more detail and includes the offer for testers: if your feedback leads to a change in *Path*, you'll get *Atlas*, the paid tier, free for a year after it launches and a lifetime discount after that.
 
 If that sounds like something you'd use, [join the waiting list](https://pathcpd.com/waitlist), and if you'd like to look around first, there's a [demo](https://pathcpd.com/explore) that doesn't need an account. The [[Projects/path|project page]] has more on what *Path* is for.
