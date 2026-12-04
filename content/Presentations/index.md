@@ -14,13 +14,17 @@ For a curated selection with fuller descriptions, and what's coming up, see the 
 
 ## 2026
 
+- **2 December** · [[Presentations/2026-12-02-cpmt-making-sense-of-ai|Making sense of AI in clinical practice]] · CPMT autumn evening speaker series, Irish Society of Chartered Physiotherapists — Online *(invited)*
+- **25 November** · Recognising and responding to paradigm shifts · AMEE ESME AI Workshops (China) — Online *(workshop)*
+- **25 November** · Understanding AI tensions across educational scales · AMEE ESME AI Workshops (China) — Online *(workshop)*
+- **24 November** · Creating conversational learning experiences and study partners · AMEE ESME AI Workshops (China) — Online *(workshop)*
+- **19 November** · Connecting the islands of HPE: building a community of practice · UWC HPE Community of Practice Colloquium — Online *(keynote)*
 - **30 October** · [[Presentations/2026-10-30-sidra-working-with-ai-agents|Working with AI agents in health systems]] · Sidra Medicine Pediatric Neuroscience Conference 2026, Neuroscience Nursing and Allied Health Symposium — Online *(invited)*
 - **24 October** · [[Presentations/2026-10-24-kinatex-practical-ai-private-practice|Practical AI for private practice]] · Kinatex education committee masterclass — Online *(workshop)*
 - **24 September** · [[Presentations/2026-09-24-atocp-making-sense-of-ai|Making sense of AI in clinical practice]] · BOA Annual Congress 2026, ATOCP session — London *(invited)*
 - **9 September** · [[Presentations/2026-09-09-ippta-ai-powered-practice-growth|AI-powered practice growth]] · IPPTA Business Meeting 2026 — Hamburg *(workshop)*
 - **5 September** · [[Presentations/2026-09-05-sasp-ethics-ai-physiotherapy|Better than, or better with?]] · SASP Symposium 2026 — Online *(invited)*
 - **4 September** · [[Presentations/2026-09-04-sasp-ai-future-physiotherapy-education|New therapeutic alliances]] · SASP Symposium 2026 — Online *(invited)*
-- **23 July** · Connecting the islands of HPE: building a community of practice · UWC HPE Community of Practice Colloquium — Online *(keynote)*
 - **8 July** · Developing AI literacy through classroom engagement · CES Learning and Teaching Community Showcase — Lincoln *(contributed)*
 - **11 June** · [[Presentations/2026-06-11-grnen-learning-alignment-problem|AI and the learning alignment problem]] · GRNEN AI Webinar Series — Online *(keynote)*
 - **11 June** · The use of AI within health and social care · National Back Exchange Moving and Handling Awareness Day — Online *(invited)*

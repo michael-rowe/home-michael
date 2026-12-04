@@ -24,33 +24,74 @@ The response, I suggest, is to raise our expectations for what education can be 
 
 ## Upcoming talks
 
-### AI in school-based occupational therapy practice
-**Date to be confirmed** · AI in OT Summit, OT Schoolhouse — Online
+### Whose competence is it? Learning with AI in physiotherapy education
+**12 December 2026** · XIII National Congress of the Italian Society of Physiotherapy (SIF) — Online
 
-An invited session for school-based occupational therapists on AI in clinical practice and practice management, tailored to educational settings. Topics include clinical judgement and professional responsibility when using AI in schools, documentation and workflow during IEP seasons, and ethical considerations in educational environments.
+A short invited talk in the congress session on AI and education, looking at AI from the student's perspective: what it means to learn with AI in a way that builds competence, and whose competence it is when AI takes part in the work.
+
+---
+
+### Responsible use of AI and digital technologies in physiotherapy learning and clinical practice
+**28 January 2027** · Vietnam Society of Student and Early Career Physiotherapists — Online
+
+An invited session for physiotherapy students and early-career physiotherapists in Vietnam, with live interpretation into Vietnamese. It covers practical digital tools and how to use AI to support learning and clinical practice while avoiding dependency, overuse, and cognitive and algorithmic bias, so that independent clinical reasoning stays at the centre of patient care.
+
+---
+
+### AI for clinicians' time: practical tips for the working day
+**5 March 2027** · CSP South Central Regional Network event — Winchester
+
+An invited talk at a regional event themed on resilience and working as a team, on practical ways AI can help clinicians manage their time and reduce stress, with a short look at where AI is heading.
+
+---
+
+### Still yours: principles for using AI in your doctorate
+**9 March 2027** · University of Gibraltar PhD Programme — Online
+
+A workshop for doctoral researchers on using AI in doctoral study from principle rather than permission: what current AI can and can't do, why the intellectual struggle of a doctorate is part of the process, the roles AI can play in a research workflow, and the skills a researcher should protect rather than delegate.
+
+## Past presentations
+
+### Making sense of AI in clinical practice
+**2 December 2026** · CPMT autumn evening speaker series, Irish Society of Chartered Physiotherapists — Online
+
+A one-hour webinar for musculoskeletal physiotherapists on what AI can now do in clinical practice, from the evidence with real patients to why people using AI often get worse answers than the AI gives on its own. It looks at what physiotherapists bring that AI systems lack, and at how clinicians can help patients who arrive having already asked their own AI.
+
+[[Presentations/2026-12-02-cpmt-making-sense-of-ai|Slides and overview →]]
+
+---
+
+### Connecting the islands of HPE: building a community of practice
+**19 November 2026** · UWC Health Professions Education Community of Practice Colloquium — Online
+
+A short keynote to launch a new community of practice connecting health professions educators across faculties at the University of the Western Cape, on building connections across disciplinary and institutional boundaries and turning everyday teaching problems into shared scholarship.
+
+---
+
+### Working with AI agents in health systems
+**30 October 2026** · Sidra Medicine Pediatric Neuroscience Conference, Doha — presented remotely
+
+An invited talk for nurses and allied health professionals on what AI agents can now do, how clinicians are responding, and families who bring their own AI into their child's care, including how clinicians can help them use it well.
+
+[[Presentations/2026-10-30-sidra-working-with-ai-agents|Slides and overview →]]
+
+---
+
+### Practical AI for private practice
+**24 October 2026** · Kinatex education committee masterclass — Online
+
+A four-hour online masterclass for rehabilitation clinicians in private practice, run as four hands-on sessions on patient education, professional development, admin and business, and closing with patients who bring their own AI into the clinic.
+
+[[Presentations/2026-10-24-kinatex-practical-ai-private-practice|Slides and overview →]]
 
 ---
 
 ### Global Summit on AI in Physiotherapy
 **10–11 October 2026** · World Physiotherapy and the Taiwan Physical Therapy Association — Taipei
 
-An invitation-only summit convened for World Physiotherapy's 75th anniversary, bringing together a small group of experts across clinical practice, education, and research and innovation. I lead the Education pillar, which has been meeting online since July. The group's work feeds into the Taipei Declaration on the responsible use of AI in physiotherapy, which will inform World Physiotherapy's global guidance.
+An invitation-only summit convened for World Physiotherapy's 75th anniversary, bringing together a small group of experts across clinical practice, education, and research. I led the Education pillar, which met online from July, and the group's work went into the Taipei Principles on the responsible use of AI in physiotherapy.
 
 ---
-
-### Masterclass: AI in private physiotherapy practice
-**24 October 2026** · Canadian Physiotherapy Association, Private Practice Education Committee — Online
-
-A four-hour practical masterclass for private practice clinicians across physiotherapy, occupational therapy, osteopathy, and allied health on applying AI in clinical and business contexts. It's built around practical activities and real workflows: AI for clinical communication, documentation, professional content, and business tasks, how to evaluate different AI platforms, and how to use AI safely and ethically. 12:30–4:30pm EDT.
-
----
-
-### Partner or foe? The rising role of AI in nursing and allied health practice
-**29–31 October 2026** · Sidra Medicine Pediatric Neuroscience Conference, Doha — presented remotely
-
-An invited talk for Sidra Medicine on the role of AI in nursing and allied health practice: where AI genuinely supports clinical work, where it falls short, and how practitioners can engage with it as a professional tool rather than treating it as either saviour or threat.
-
-## Past presentations
 
 ### Making sense of AI in clinical practice
 **24 September 2026** · ATOCP session, BOA Annual Congress 2026 — London

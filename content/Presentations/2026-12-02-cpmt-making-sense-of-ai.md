@@ -34,23 +34,19 @@ linkedin:
 
 ## Overview
 
-The CPMT invited me to speak in its evening series on technology in rehabilitation, which comes at a time when Ireland is joining up the technology used across its public and private services. The organisers had been at the [webinar I gave for MACP members](../Presentations/2026-05-13-macp-making-sense-of-ai) in May, and asked for something close to it.
+A one-hour webinar for musculoskeletal physiotherapists on what AI can now do in clinical practice, and how clinicians and their patients can use it well.
 
-The talk starts with what AI can do now. In 2023 and 2024 the striking results came from written cases and simulations. The evidence has since moved to real patients: second opinions in emergency departments, AI taking histories before primary care appointments, and allied health clinicians in private practice spending less time on notes after three months with an AI scribe. Bean and colleagues' Oxford study complicates the picture in a useful way. The AI on its own named the right condition 95% of the time, but members of the public using the same AI managed under 35%, mostly because they left out details that mattered and asked closed questions. Taking a history is still a clinical skill, whoever is asking the questions.
+The evidence has moved from simulated cases to real patients: second opinions in emergency departments, AI-taken histories before primary care appointments, and AI scribes in allied health private practice. A 2026 Oxford study adds an important qualification. On its own the AI named the right condition 95% of the time, but members of the public using the same AI managed under 35%, mostly because they left out details that mattered and asked closed questions. Taking a history is still a clinical skill, whoever is asking the questions.
 
-From there I look at four common responses to AI, which I call sanctuary strategies: denial, retreat, restriction and resignation. Each of them leaves the clinician watching something happen to them. What I'd offer instead is that physiotherapists bring something AI systems don't have. The models have no memory of you between sessions and no idea who your patients are, so the context a clinician brings is what makes their output useful in a clinic: your specialism, your patient population, how you reason and what you've seen.
+The talk then looks at four common responses to AI, which I call sanctuary strategies: denial, retreat, restriction and resignation. Each is understandable, and each leaves clinicians outside a change they're well placed to help shape. What physiotherapists bring is context that AI systems lack, since the models have no memory of you and no knowledge of your patients: your specialism, your patient population, how you reason and what you've seen.
 
-The second half turns to patients, who already use AI to research their symptoms and prepare questions before they arrive. I'd treat that as patients exercising agency over their own health, and the talk looks at how physiotherapists can help them use it well: asking open questions, giving their AI useful context, being careful about what they share, and bringing what it said back to the appointment. It closes with what changes in the therapeutic relationship, and in the MDT, when everyone brings their own AI with their own context into the room.
+The second half turns to patients, who already use AI before their appointments, and to how physiotherapists can help them ask open questions, give useful context, share carefully and bring what the AI said back to the session. It closes with what changes in the therapeutic relationship, and in the MDT, when everyone brings their own AI into the room.
 
 ## Handout
 
-The one-page handout covers the main parts of the talk, three concepts it depends on, the things to try next, and where to read more. It's written for any physiotherapist, so you don't need to have been at the webinar to use it.
+A one-page summary of the talk, three concepts it depends on, things to try next, and further reading, written for any physiotherapist.
 
 [Download the handout (PDF)](/static/presentations/2026-cpmt-making-sense-of-ai-handout.pdf)
-
-## Further reading
-
-This is the latest version of a talk I've given to [MACP members](../Presentations/2026-05-13-macp-making-sense-of-ai) and in the [ATOCP session at the BOA Congress](../Presentations/2026-09-24-atocp-making-sense-of-ai). [Context sovereignty for AI-supported learning](../Essays/context-sovereignty) develops the idea of context sovereignty at more length, and [We're comparing AI chatbot health advice to the wrong thing](../Posts/2026-05-15-ai-chatbot-health-advice) takes up the argument about patients' own use of AI and the standards we hold it to.
 
 ## Slides
 
