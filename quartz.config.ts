@@ -74,6 +74,9 @@ const config: QuartzConfig = {
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,
+        // Quartz's default is 10; Path's feed import reads this file, so a
+        // longer feed lets it take the whole blog (Michael, 2026-12-09).
+        rssLimit: 50,
       }),
       Plugin.Assets(),
       // Generates the resized WebP derivatives that MediaOptimization points at
