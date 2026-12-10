@@ -74,9 +74,13 @@ const config: QuartzConfig = {
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,
-        // Quartz's default is 10; Path's feed import reads this file, so a
-        // longer feed lets it take the whole blog (Michael, 2026-12-09).
-        rssLimit: 50,
+        // No limit: the feed carries every post, essay, note, presentation,
+        // guide and podcast (about 200 items). Path's feed import takes one
+        // category at a time, and with a limit the frequent notes pushed
+        // older essays and talks out (50 held 1 of 13 essays; Michael,
+        // 2026-12-10). Undefined, not left out: left out, Quartz's default
+        // of 10 applies.
+        rssLimit: undefined,
       }),
       Plugin.Assets(),
       // Generates the resized WebP derivatives that MediaOptimization points at

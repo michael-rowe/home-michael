@@ -55,7 +55,20 @@ function generateSiteMap(cfg: GlobalConfiguration, idx: ContentIndexMap): string
 // Only actual content types appear in the feed — structural pages (home,
 // speaking, folder indexes) would otherwise consume feed slots whenever their
 // dates reset on a rework.
-const RSS_CONTENT_TYPES = new Set(["post", "essay", "note", "presentation", "guide", "podcast"])
+//
+// Each type is also written as the item's <category>, named as the site's
+// section, so a feed reader or importer can take one kind of writing at a
+// time. Path's feed import filters on it: presentations onto one activity,
+// posts onto another, notes nowhere (Michael, 2026-12-10; pathcpd #1958).
+// Tags are left out: they would bury the six sections in dozens of labels.
+const RSS_CATEGORIES: Record<string, string> = {
+  post: "Posts",
+  essay: "Essays",
+  note: "Notes",
+  presentation: "Presentations",
+  guide: "Guides",
+  podcast: "Podcasts",
+}
 
 function generateRSSFeed(cfg: GlobalConfiguration, idx: ContentIndexMap, limit?: number): string {
   const base = cfg.baseUrl ?? ""
@@ -64,12 +77,13 @@ function generateRSSFeed(cfg: GlobalConfiguration, idx: ContentIndexMap, limit?:
     <title>${escapeHTML(content.title)}</title>
     <link>https://${joinSegments(base, encodeURI(slug))}</link>
     <guid>https://${joinSegments(base, encodeURI(slug))}</guid>
+    <category>${escapeHTML(RSS_CATEGORIES[content.contentType!])}</category>
     <description><![CDATA[ ${content.richContent ?? content.description} ]]></description>
     <pubDate>${content.date?.toUTCString()}</pubDate>
   </item>`
 
   const items = Array.from(idx)
-    .filter(([_, content]) => content.contentType && RSS_CONTENT_TYPES.has(content.contentType))
+    .filter(([_, content]) => content.contentType && Object.hasOwn(RSS_CATEGORIES, content.contentType))
     .sort(([_, f1], [__, f2]) => {
       if (f1.date && f2.date) {
         return f2.date.getTime() - f1.date.getTime()
