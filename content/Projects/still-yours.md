@@ -1,12 +1,12 @@
 ---
 type: project
 title: "Still Yours: a doctoral researcher's guide to AI"
-description: "A book written with Benita Olivier for postgraduate researchers, on using AI without giving up the development a research degree exists to produce. It takes seriously the question researchers are already asking: why bother doing a research degree when AI can produce much of the work? We think the answer is that, while a thesis is the artefact, the researcher is the point. The practical middle is organised by the kind of relationship a researcher has with AI rather than by research stage: thinking partner, research assistant, writing collaborator, mediator of relationships, project manager. Springer Nature, expected November 2026."
-meta-description: A book with Benita Olivier on using AI in postgraduate research without losing the development a research degree exists to produce.
+description: "A book written with Benita Olivier for doctoral students, on using AI without giving up the development a research degree exists to produce. It takes seriously the question researchers are already asking: why bother doing a research degree when AI can produce much of the work? We think the answer is that, while a thesis is the artefact, the researcher is the point. The practical middle is organised by the kind of relationship a researcher has with AI rather than by research stage: thinking partner, research assistant, writing collaborator, mediator of relationships, project manager. Published by Springer Nature in December 2026."
+meta-description: A book with Benita Olivier for doctoral students on using AI without losing the development a doctorate exists to produce. Springer Nature, 2026.
 author: "[[Michael Rowe]]"
 created: 2026-08-17
-updated: 2026-09-14
-status: In production
+updated: 2026-12-12
+status: Published
 role: Co-author, with Benita Olivier
 tags:
   - research-methods
@@ -24,7 +24,7 @@ draft: false
 linkedin:
 ---
 
-> [!info] A guide to using AI in postgraduate research, written with Benita Olivier.
+> [!info] A guide for doctoral students on using AI, written with Benita Olivier.
 > AI can now produce a great deal of what a research degree asks for. The book takes that seriously rather than arguing around it: the thesis is the artefact, and the researcher is the point.
 
 ## What it is
@@ -35,7 +35,7 @@ linkedin:
 
 </div>
 
-*Still Yours: A Doctoral Researcher's Guide to AI* (Springer Nature, expected November 2026) is written with [Benita Olivier](https://www.researchmasterminds.com/), who works with postgraduate researchers across a wide range of disciplines.
+*Still Yours: A Doctoral Researcher's Guide to AI* ([Springer Nature, 2026](https://link.springer.com/book/10.1007/978-3-032-41048-1)) is written with [Benita Olivier](https://www.researchmasterminds.com/), who works with postgraduate researchers across a wide range of disciplines.
 
 Most of the available guidance sits at one of two extremes. At one end are detection, prohibition and institutional policy; at the other, tutorials for particular tools. We think that neither of these positions reaches the question a researcher actually has at their desk on a Tuesday evening, looking at a draft that isn't working: should I use it for this, right now, and what happens to me if I do? That question cannot be answered in general, because the answer depends on what the task is for and on what the researcher is supposed to become by doing it.
 
@@ -57,19 +57,18 @@ Three ideas run through all of the book. The first is a way of reading any parti
 
 ## Who it is for
 
-The primary audience for the book is the doctoral researcher but it's written for anyone doing supervised research that ends in a thesis: PhD and professional doctorate candidates, MPhil, Masters by research, MRes. Supervisors, research development staff and programme leads will find it useful too, particularly where a department wants to say something more specific to its students than "follow the policy".
+The book is for doctoral students, whether they're doing a PhD or a professional doctorate, at any stage of the degree and in any discipline. It's for the student who already uses AI every day and wonders what it's doing to their development, and for the one who has avoided it so far and wants to know where it could help.
 
 The book stays at the level of principles and worked practice, on the grounds that named products date within months while the reasoning about what to delegate to AI holds for longer, and is therefore the more sustainable lesson.
 
-## Status
+## Getting a copy
 
-Publication is expected in November 2026. The exact date is not yet confirmed.
+Springer Nature published the book in December 2026. It's on [Springer Nature Link](https://link.springer.com/book/10.1007/978-3-032-41048-1) as an eBook (EPUB and PDF) and in softcover, and the code **SPRAUT** takes 20% off there for individual buyers. If your university subscribes to Springer's eBook collections you may already have access through your library; if not, ask the library to buy a copy.
 
-## Find out more
+> Olivier, B., & Rowe, M. (2027). *Still yours: A doctoral researcher's guide to AI*. Springer Cham. https://doi.org/10.1007/978-3-032-41048-1
 
-The book has a landing page at [researchmasterminds.com/ai-and-your-doctorate](https://www.researchmasterminds.com/ai-and-your-doctorate), where you can read more about it and sign up to hear when it is published.
+## Related work on this site
 
-Related work on this site:
 
 - Project: [[Projects/research-harness|The research harness]], a structured operating context for working with AI agents in doctoral research
 - Essay: [[Essays/research-harness-doctoral-ai|The research harness: a framework for bounded AI use in doctoral work]]

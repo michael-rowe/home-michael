@@ -21,7 +21,7 @@ The projects I'm working on right now, mostly focused on professional developmen
 
 <a href="Projects/path"><img src="Media/path_home.png" alt="Path" /><span class="keynote-caption"><strong>Path</strong>: a portfolio tool that works towards a standard, so the evidence accumulates as you go rather than being assembled the week before a deadline.</span></a>
 
-<a href="Projects/still-yours"><img src="Media/still-yours-card.png" alt="Still Yours: A Doctoral Researcher's Guide to AI" /><span class="keynote-caption"><strong>Still Yours</strong>: a book with Benita Olivier on using AI in postgraduate research without giving up the development a research degree exists to produce (Springer Nature, expected November 2026).</span></a>
+<a href="Projects/still-yours"><img src="Media/still-yours-card.png" alt="Still Yours: A Doctoral Researcher's Guide to AI" /><span class="keynote-caption"><strong>Still Yours</strong>: a book with Benita Olivier for doctoral students on using AI without giving up the development a doctorate exists to produce (Springer Nature, 2026).</span></a>
 
 <a href="Projects/research-harness"><img src="Media/research-harness-guide-thumb.png" alt="The research harness" /><span class="keynote-caption">The <strong>research harness</strong>: a structured operating context for working with AI agents in doctoral research.</span></a>
 
@@ -67,7 +67,7 @@ I'm often invited to speak about teaching, research and scholarly practice, and 
 
 </div>
 
-Beyond the talks, I'm co-authoring [[Projects/still-yours|a book on AI for doctoral researchers]] with Benita Olivier (Springer Nature, expected November 2026), and leading a chapter in a Springer reference volume on AI in medical education.
+Beyond the talks, I've co-authored [[Projects/still-yours|a book on AI for doctoral students]] with Benita Olivier (Springer Nature, 2026), and I'm leading a chapter in a Springer reference volume on AI in medical education.
 
 ## Explore
 
