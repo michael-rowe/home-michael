@@ -31,7 +31,7 @@ linkedin:
 
 <div class="float-figure">
 
-![[Media/still-yours-cover.png|Still Yours: A Doctoral Researcher's Guide to AI — Springer Nature cover, Benita Olivier and Michael Rowe]]
+![[Media/still-yours-cover-flat.png|Still Yours: A Doctoral Researcher's Guide to AI — Springer Nature cover, Benita Olivier and Michael Rowe]]
 
 </div>
 
