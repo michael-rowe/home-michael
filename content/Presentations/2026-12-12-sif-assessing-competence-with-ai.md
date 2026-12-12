@@ -34,9 +34,9 @@ linkedin:
 
 A 15-minute talk on assessing competence with AI, opening the AI and education session at the Italian Society of Physiotherapy's national congress, which this year was about physiotherapy in the era of artificial intelligence.
 
-Almost all students now use generative AI for work that's assessed, and detection can only tell us whether they used it, when what they learn depends on how. I start from a distinction Salomon, Perkins and Globerson drew in 1991, between how well someone performs while using a tool and what they can still do once it's taken away. Bastani and colleagues' study of an AI maths tutor shows why it matters: the same results read as AI harming learning if you count only what students could do alone, and as student and AI together learning more if you count what they did with it.
+Almost all students now use generative AI for work that's assessed, and detection can only tell us whether they used it, when what they learn depends on how. I start from a distinction Salomon, Perkins and Globerson drew in 1991, between how well someone performs while using a tool and what they can still do once it's taken away. Bastani and colleagues' study of about 1,000 secondary-school students learning maths with ChatGPT shows why it matters: the same results read as AI harming learning if you count only what students could do alone, and as student and AI together learning more if you count what they did with it.
 
-So whose competence are we developing? The talk sets out three positions a programme can take. In the first, competence is what the student can do alone, which is where I think most of the sector is now. In the second, it's how well the student directs AI, what they hand over, what they check and what they answer for, which is where forward-leaning programmes are heading. In the third, competence belongs to the student and AI working together, which I think is where this ends up, and which asks us to change how we assess students and evaluate programmes. Each position asks something different of curricula, teachers and regulators.
+So whose competence are we developing? The talk sets out three positions a programme can take. In the first, competence is what the student can do alone, and using AI is cheating; I think this is where most of the sector is now. In the second, it's how well the student directs AI, what they hand over, what they check and what they answer for, and using AI becomes a skill to assess like any other; this is where forward-leaning programmes are heading. In the third, competence belongs to the student and AI working together, and using AI is part of the competence itself; I think this is where it ends up, and it asks us to change how we assess students and evaluate programmes. Each position asks something different of curricula, teachers and regulators.
 
 I didn't come with answers for anyone's programme. The talk closes with a question to take back to any assessment you set: whose competence does it measure, and is that what you want it to measure?
 
@@ -52,3 +52,5 @@ I didn't come with answers for anyone's programme. The talk closes with a questi
 ></iframe>
 
 *Use arrow keys or click to navigate slides. [Open slides in full screen](https://michael-rowe.github.io/home-michael/static/presentations/2026-sif-assessing-competence-with-ai.html)*
+
+[Download the slides (PDF)](/static/presentations/2026-sif-assessing-competence-with-ai.pdf)
