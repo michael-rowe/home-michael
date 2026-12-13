@@ -33,6 +33,9 @@ jobs:
       - name: Validate taxonomy
         run: npm run validate
 
+      - name: Add published talks to the presentations index
+        run: npm run sync:presentations
+
       - name: Build Quartz
         run: npx quartz build
 

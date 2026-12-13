@@ -97,6 +97,8 @@ Each piece of content requires a `type:` field. **The schema for each type is it
 **`type: presentation`** — Conference and invited presentations (within `content/Presentations/`)
 *Slides are generated with Marp CLI and stored in `quartz/static/presentations/` to preserve the `.html` extension. The iframe `src` uses the full production URL (`https://michael-rowe.github.io/home-michael/static/presentations/…`) to prevent Quartz's link transformer from stripping the extension.*
 
+**`content/Presentations/index.md` fills its own gaps.** The list is hand-written, and talks without a page live only there. At deploy, `scripts/sync-presentations-index.mjs` (`npm run sync:presentations`) adds a line for every published presentation page the index does not yet link to, under its year in date order, and leaves existing lines alone. It edits only the CI copy, so a local file can lag the live page; run the script locally to bring it level. Link text is `short_title`, else `title`. Set `short_title` when the title carries the event after a colon, or the index shows the whole thing (the build warns). `--check` reports without writing.
+
 **`type: newsletter`** — Monthly newsletter issues (within `content/Newsletters/`)
 *Deliberately absent: `author` (every issue is Michael's, and no byline renders), `meta-description` and `keyphrase` (an issue is not a search target — it is read by subscribers who already arrived).*
 

@@ -15,6 +15,7 @@
     "quartz": "./quartz/bootstrap-cli.mjs",
     "check": "tsc --noEmit",
     "validate": "node scripts/validate-taxonomy.mjs --strict",
+    "sync:presentations": "node scripts/sync-presentations-index.mjs",
     "fetch:podcasts": "node scripts/fetch-podcasts.mjs",
     "format": "npx prettier . --write",
     "test": "tsx --test"
