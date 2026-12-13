@@ -24,13 +24,6 @@ The response, I suggest, is to raise our expectations for what education can be 
 
 ## Upcoming talks
 
-### Whose competence is it? Learning with AI in physiotherapy education
-**12 December 2026** · XIII National Congress of the Italian Society of Physiotherapy (SIF) — Online
-
-A short invited talk in the congress session on AI and education, looking at AI from the student's perspective: what it means to learn with AI in a way that builds competence, and whose competence it is when AI takes part in the work.
-
----
-
 ### Responsible use of AI and digital technologies in physiotherapy learning and clinical practice
 **28 January 2027** · Vietnam Society of Student and Early Career Physiotherapists — Online
 
@@ -51,6 +44,15 @@ An invited talk at a regional event themed on resilience and working as a team, 
 A workshop for doctoral researchers on using AI in doctoral study from principle rather than permission: what current AI can and can't do, why the intellectual struggle of a doctorate is part of the process, the roles AI can play in a research workflow, and the skills a researcher should protect rather than delegate.
 
 ## Past presentations
+
+### Whose competence is it? Assessing competence with AI in physiotherapy education
+**12 December 2026** · XIII National Congress of the Italian Society of Physiotherapy (SIF) — Online
+
+A short invited talk opening the congress session on AI and education. When students learn with AI, a programme has to decide whose competence it is assessing; the talk sets out three positions it can take, from the student alone to the student and AI working together.
+
+[[Presentations/2026-12-12-sif-assessing-competence-with-ai|Slides and overview →]]
+
+---
 
 ### Making sense of AI in clinical practice
 **2 December 2026** · CPMT autumn evening speaker series, Irish Society of Chartered Physiotherapists — Online

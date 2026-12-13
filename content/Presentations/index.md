@@ -14,6 +14,7 @@ For a curated selection with fuller descriptions, and what's coming up, see the 
 
 ## 2026
 
+- **12 December** · [[Presentations/2026-12-12-sif-assessing-competence-with-ai|Whose competence is it? Assessing competence with AI in physiotherapy education]] · XIII SIF National Congress, AI and education session, Società Italiana di Fisioterapia — Online *(invited)*
 - **2 December** · [[Presentations/2026-12-02-cpmt-making-sense-of-ai|Making sense of AI in clinical practice]] · CPMT autumn evening speaker series, Irish Society of Chartered Physiotherapists — Online *(invited)*
 - **25 November** · Recognising and responding to paradigm shifts · AMEE ESME AI Workshops (China) — Online *(workshop)*
 - **25 November** · Understanding AI tensions across educational scales · AMEE ESME AI Workshops (China) — Online *(workshop)*
