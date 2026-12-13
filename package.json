@@ -17,6 +17,7 @@
     "validate": "node scripts/validate-taxonomy.mjs --strict",
     "sync:presentations": "node scripts/sync-presentations-index.mjs",
     "sync:speaking": "node scripts/sync-speaking-page.mjs",
+    "sync:podcasts": "node scripts/sync-podcasts-guest-list.mjs",
     "fetch:podcasts": "node scripts/fetch-podcasts.mjs",
     "format": "npx prettier . --write",
     "test": "tsx --test"

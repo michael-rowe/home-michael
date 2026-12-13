@@ -58,13 +58,15 @@ function lineKey(line) {
 }
 
 /**
- * Insert one entry into the index text. Pure: returns the new text.
- * entry = { y, m, d, line }
+ * Insert one entry into a year-by-year list. Pure: returns the new text.
+ * entry = { y, m, d, line }; level is the year heading's hashes ('##', '###').
+ * Also used by sync-podcasts-guest-list.mjs.
  */
-export function insertEntry(text, entry) {
+export function insertEntry(text, entry, level = '##') {
   const lines = text.split('\n')
   const key = entry.m * 100 + entry.d
-  const headingRe = /^## (\d{4})\s*$/
+  const headingRe = new RegExp(`^${level} (\\d{4})\\s*$`)
+  const isHeading = (l) => /^#{1,6} /.test(l) && l.split(' ')[0].length <= level.length
 
   let headingIdx = lines.findIndex((l) => l.match(headingRe)?.[1] === String(entry.y))
 
@@ -74,7 +76,7 @@ export function insertEntry(text, entry) {
       const m = l.match(headingRe)
       return m && +m[1] < entry.y
     })
-    const block = [`## ${entry.y}`, '', entry.line, '']
+    const block = [`${level} ${entry.y}`, '', entry.line, '']
     if (at < 0) {
       while (lines.length && lines[lines.length - 1] === '') lines.pop()
       lines.push('', ...block)
@@ -89,7 +91,7 @@ export function insertEntry(text, entry) {
   while (i < lines.length && lines[i].trim() === '') i++
   let insertAt = -1
   let lastItem = -1
-  for (; i < lines.length && !lines[i].startsWith('## '); i++) {
+  for (; i < lines.length && !isHeading(lines[i]); i++) {
     const k = lineKey(lines[i])
     if (k === null) continue
     lastItem = i

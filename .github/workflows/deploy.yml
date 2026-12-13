@@ -41,6 +41,9 @@ jobs:
       - name: Move finished talks on the speaking page
         run: npm run sync:speaking
 
+      - name: Add guest appearances to the podcasts index
+        run: npm run sync:podcasts
+
       - name: Build Quartz
         run: npx quartz build
 
