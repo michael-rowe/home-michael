@@ -12,6 +12,13 @@
  *    published page has the same date, no entry on the page links to it yet,
  *    and no other unlinked entry shares that date.
  *
+ * 3. Adds a past entry for each published presentation page the speaking page
+ *    does not link to, built from its frontmatter: short_title (else title),
+ *    date, event, location, description, and the link. Skipped when the page
+ *    is dated in the future, when an upcoming entry shares its date (it moves
+ *    and is linked the next day), or when an unlinked entry is dated within
+ *    14 days before it (probably the same talk; the build warns instead).
+ *
  * "Passed" means the entry's last day is before today (UTC), so a talk moves
  * the day after it is given. The deploy workflow runs daily for this reason.
  *
@@ -162,6 +169,47 @@ export function addLinks(text, pages) {
   return { text, linked: edits.map((e) => e.slug) }
 }
 
+const daysBetween = (a, b) => (Date.parse(b) - Date.parse(a)) / 86400000
+
+export function formatEntry(slug, fm, date) {
+  const [y, m, d] = date.split('-').map(Number)
+  const title = String(fm.short_title || fm.title || slug).trim()
+  const event = String(fm.event ?? '').trim()
+  const location = String(fm.location ?? '').trim()
+  let line = `**${d} ${MONTHS[m - 1]} ${y}**`
+  if (event) line += ` · ${event}`
+  if (location) line += ` — ${location}`
+  const parts = [`### ${title}`, line]
+  const description = String(fm.description ?? '').trim()
+  if (description) parts.push('', description)
+  parts.push('', `[[Presentations/${slug}|${LINK_TEXT}]]`)
+  return parts.join('\n')
+}
+
+/** Add past entries for published pages the speaking page never links to. Pure. */
+export function addMissing(text, pages, today) {
+  const added = [], warnings = []
+  const entries = [...text.matchAll(/^### .*$/gm)].map((m, i, all) => {
+    const block = text.slice(m.index, all[i + 1]?.index ?? text.length)
+    return { date: entryDate(block), linked: block.includes('[[Presentations/') }
+  })
+  const up = sectionBounds(text, UPCOMING)
+  const upcomingDates = new Set(up ? splitEntries(text.slice(up.bodyStart, up.end)).map(entryDate).filter(Boolean) : [])
+
+  for (const { slug, fm, date } of pages.sort((a, b) => a.date.localeCompare(b.date))) {
+    if (text.includes(`[[Presentations/${slug}|`) || text.includes(`[[Presentations/${slug}]]`)) continue
+    if (date > today || upcomingDates.has(date)) continue
+    const near = entries.filter((e) => !e.linked && e.date && daysBetween(e.date, date) >= 0 && daysBetween(e.date, date) <= 14)
+    if (near.length) {
+      warnings.push(`Presentations/${slug} is not linked, and an unlinked entry dated ${near[0].date} may be the same talk; add the link by hand.`)
+      continue
+    }
+    text = insertPast(text, formatEntry(slug, fm, date), date)
+    added.push(slug)
+  }
+  return { text, added, warnings }
+}
+
 function loadPages() {
   return fs.readdirSync(DIR)
     .filter((f) => f.endsWith('.md') && f !== 'index.md')
@@ -169,6 +217,7 @@ function loadPages() {
     .filter(({ data }) => data.draft === false && data.date)
     .map(({ slug, data }) => ({
       slug,
+      fm: data,
       date: data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date).slice(0, 10),
     }))
 }
@@ -181,12 +230,17 @@ function main() {
 
   const original = fs.readFileSync(PAGE, 'utf8')
   const step1 = moveFinished(original, today)
-  const step2 = addLinks(step1.text, loadPages())
+  const pages = loadPages()
+  const step2 = addLinks(step1.text, pages)
+  const step3 = addMissing(step2.text, pages, today)
+  step2.text = step3.text
 
   for (const t of step1.moved) console.log(`${check ? 'Would move' : 'Moved'} to past: ${t}`)
   for (const s of step2.linked) console.log(`${check ? 'Would link' : 'Linked'}: Presentations/${s}`)
+  for (const s of step3.added) console.log(`${check ? 'Would add' : 'Added'} to past: Presentations/${s}`)
+  for (const w of step3.warnings) console.warn(`::warning file=${PAGE}::${w}`)
   if (step2.text === original) {
-    console.log('Speaking page: upcoming talks are current.')
+    console.log('Speaking page: upcoming and past talks are current.')
     return
   }
   if (check) process.exit(1)

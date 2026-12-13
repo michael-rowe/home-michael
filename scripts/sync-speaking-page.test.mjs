@@ -75,3 +75,28 @@ test('does not link a page already linked elsewhere, or an ambiguous date', () =
   const two = [{ slug: 'x', date: '2026-06-11' }, { slug: 'y', date: '2026-06-11' }]
   assert.equal(addLinks(PAGE, two).text, PAGE)
 })
+
+import { addMissing } from './sync-speaking-page.mjs'
+
+const fm = (extra = {}) => ({ title: 'Long: Event', short_title: 'Long', event: 'Event E', location: 'Online', description: 'What it covered.', ...extra })
+
+test('adds a past entry for an unlinked page, in date order', () => {
+  const { text, added } = addMissing(PAGE, [{ slug: '2026-12-20-e', date: '2026-12-20', fm: fm() }], '2027-01-01')
+  assert.deepEqual(added, ['2026-12-20-e'])
+  assert.match(text, /## Past presentations\n\n### Long\n\*\*20 December 2026\*\* · Event E — Online\n\nWhat it covered\.\n\n\[\[Presentations\/2026-12-20-e\|Slides and overview →\]\]\n\n---\n\n### Recent/)
+})
+
+test('skips future pages, pages whose talk is still upcoming, and linked pages', () => {
+  const pages = [
+    { slug: 'future', date: '2027-06-01', fm: fm() },
+    { slug: 'soon', date: '2027-01-28', fm: fm() },
+    { slug: '2026-12-12-c', date: '2026-12-12', fm: fm() },
+  ]
+  assert.equal(addMissing(PAGE, pages, '2027-01-28').text, PAGE)
+})
+
+test('warns instead of adding when an unlinked entry sits just before the page date', () => {
+  const { text, warnings } = addMissing(PAGE, [{ slug: 'd-late', date: '2026-06-14', fm: fm() }], '2027-01-01')
+  assert.equal(text, PAGE)
+  assert.equal(warnings.length, 1)
+})

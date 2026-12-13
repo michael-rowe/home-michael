@@ -38,7 +38,7 @@ jobs:
       - name: Add published talks to the presentations index
         run: npm run sync:presentations
 
-      - name: Move finished talks on the speaking page
+      - name: Bring the speaking page up to date
         run: npm run sync:speaking
 
       - name: Add guest appearances to the podcasts index
