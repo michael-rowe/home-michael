@@ -1,6 +1,7 @@
 ---
 type: podcast
 title: "What happens when AI joins the leadership team?"
+short_title: "What happens when AI joins the leadership team?"
 description: "A conversation with Sharon Black on the Leadership Biscuits podcast about what AI asks of leaders in health and social care. The argument is that AI is not a technology project to be handed to IT, because it reaches into decision-making, workflow, governance, education and patient care. We talk about using AI as a thinking partner rather than a productivity tool, why augmentation is a more useful frame than replacement, what universities need to rethink about assessment, and why leaders who have not used these systems themselves cannot govern them well."
 meta-description: "Michael Rowe on the Leadership Biscuits podcast: why AI is a leadership question, not an IT project, in health and social care."
 author:
