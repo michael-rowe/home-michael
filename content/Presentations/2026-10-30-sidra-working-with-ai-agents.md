@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Working with AI agents in health systems: Sidra Medicine Pediatric Neuroscience Conference"
+short_title: "Working with AI agents in health systems"
 description: "An invited online talk for nurses and allied health professionals in the Neuroscience Nursing and Allied Health Symposium at the Sidra Medicine Pediatric Neuroscience Conference 2026. It looks at what AI agents can now do, at how clinicians are responding, and at families who bring their own AI into their child's care, including how clinicians can help them use it well. It closes with one thing to try: asking the next family you see how they're using AI."
 meta-description: "Sidra Medicine Pediatric Neuroscience Conference 2026: AI agents in nursing and allied health practice, the evidence, and families who bring their own AI."
 author:

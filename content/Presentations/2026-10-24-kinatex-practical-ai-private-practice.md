@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Practical AI for private practice"
+short_title: "Practical AI for private practice"
 description: "A four-hour online masterclass for rehabilitation clinicians in the Kinatex network, run as four hands-on sessions on patient education, professional development, admin and business, and closing with patients who bring their own AI into the clinic."
 meta-description: "Kinatex masterclass on practical AI for rehabilitation clinicians in private practice: patient education, professional development, admin, business, and patients' own AI."
 author:

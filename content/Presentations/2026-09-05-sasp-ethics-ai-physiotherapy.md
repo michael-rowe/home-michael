@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Better than, or better with?"
+short_title: "Better than, or better with?"
 description: "A panel presentation for the South African Society of Physiotherapy's 2026 Symposium, on ethics and the use of AI in physiotherapy. Argues against framing AI in healthcare as a capability contest to be won or lost, and asks a more uncomfortable question: whether keeping the human in the loop is sometimes less about patient benefit than about our own discomfort with the alternative. Closes with concrete ways to bring AI into the clinical conversation rather than manage it as a threat."
 meta-description: Invited SASP Symposium panel on AI ethics in physiotherapy, the capability-contest framing, and bringing AI into the clinical conversation.
 author:

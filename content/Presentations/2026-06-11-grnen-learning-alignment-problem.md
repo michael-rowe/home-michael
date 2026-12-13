@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "AI and the learning alignment problem"
+short_title: "AI and the learning alignment problem"
 description: "An invited keynote webinar for the Global Research Nursing Education Network, whose members work across the US, Canada, and Africa. The talk names a learning alignment problem in education that is structurally identical to the value alignment problem in AI safety: systems optimise the measurable proxy rather than the thing the proxy stands for, and AI has made the gap between the two impossible to ignore. It works through what nursing formation actually requires, why more accurate detection cannot help, and what shifts when educators design for the conditions of cognitive struggle rather than for the artefact."
 meta-description: "GRNEN keynote on the learning alignment problem — why education optimises proxies rather than formation, and what AI exposes."
 author:

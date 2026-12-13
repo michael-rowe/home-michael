@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "AI-powered practice growth"
+short_title: "AI-powered practice growth"
 description: "A full-day workshop for the International Private Physiotherapy Association's business meeting in Hamburg, run as four linked sessions: how AI actually works and how to prompt it well, building content for a real client group, getting that content found and trusted, and drafting a three-year business plan. Delegates build a single practice file across the day, using their own practice as the input, and leave with a persona, a piece of content in five formats, a communication plan, and a draft growth plan. Every exercise runs on free-tier tools."
 meta-description: "IPPTA Hamburg workshop on AI in private physiotherapy practice — prompting, content, communication, and a three-year business plan."
 author:

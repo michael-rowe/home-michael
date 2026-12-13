@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Making sense of AI in clinical practice: ISCP CPMT webinar"
+short_title: "Making sense of AI in clinical practice"
 description: "An invited evening webinar for the Chartered Physiotherapists in Musculoskeletal Therapy, a clinical interest group of the Irish Society of Chartered Physiotherapists, in its series on technology in rehabilitation. It looks at what AI can now do with real patients, why people using AI often get worse answers than the AI gives on its own, and what physiotherapists bring that AI systems don't have. The second half turns to patients who arrive having already asked their AI, and how we can help them ask it better."
 meta-description: "ISCP CPMT webinar on AI in musculoskeletal physiotherapy: clinical AI evidence, context sovereignty, and helping patients use their own AI well."
 author:

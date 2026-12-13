@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Whose competence is it? Assessing competence with AI in physiotherapy education: SIF National Congress"
+short_title: "Whose competence is it? Assessing competence with AI in physiotherapy education"
 description: "An invited online talk opening the AI and education session at the XIII National Congress of the Italian Society of Physiotherapy. When students learn with AI, a programme has to decide whose competence it is assessing, and the talk sets out three positions it can take, from the student alone to the student and AI working together. It closes with a question to ask of any assessment you set."
 meta-description: "SIF National Congress 2026 talk on assessing competence with AI in physiotherapy education, and three positions a programme can take."
 keyphrase: assessing competence with AI

@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "Beyond document management: Graph infrastructure for professional curricula"
+short_title: "Beyond document management: Graph infrastructure for professional curricula"
 description: "Professional education curricula face a fundamental infrastructure problem: while comprehensively documented, they lack systematic queryability. This presentation introduces a three-layer architecture using graph databases as the source of truth for curriculum structure, supported by vector databases for content retrieval and the Model Context Protocol for stakeholder interfaces."
 meta-description: A contributed presentation at the Advance HE AI Symposium 2026 proposing graph database infrastructure for queryable professional education curricula.
 author:

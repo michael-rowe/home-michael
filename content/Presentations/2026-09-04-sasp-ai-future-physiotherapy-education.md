@@ -1,6 +1,7 @@
 ---
 type: presentation
 title: "New therapeutic alliances"
+short_title: "New therapeutic alliances"
 description: "A panel presentation for the South African Society of Physiotherapy's 2026 Symposium, on AI and the future of physiotherapy education. Patients are already arriving at consultations having consulted AI first, and are increasingly capable of getting genuinely useful health guidance from it. The talk asks what this means for practice, research, and education — not whether AI will replace clinical judgement, but how the profession prepares students and practitioners for patients who bring an AI-shaped health literacy into the room."
 meta-description: Invited SASP Symposium panel on AI and the future of physiotherapy education, patient AI literacy, and preparing students.
 author:
