@@ -35,7 +35,7 @@ linkedin:
 
 </div>
 
-*Still Yours: A Doctoral Researcher's Guide to AI* ([Springer Nature, 2026](https://link.springer.com/book/10.1007/978-3-032-41048-1)) is written with [Benita Olivier](https://www.researchmasterminds.com/), who works with postgraduate researchers across a wide range of disciplines.
+*Still Yours: A Doctoral Researcher's Guide to AI* ([Springer Nature, 2026](https://www.awin1.com/cread.php?awinmid=26429&awinaffid=3185758&campaign=author&ued=https%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F978-3-032-41048-1), affiliate link) is written with [Benita Olivier](https://www.researchmasterminds.com/), who works with postgraduate researchers across a wide range of disciplines.
 
 Most of the available guidance sits at one of two extremes. At one end are detection, prohibition and institutional policy; at the other, tutorials for particular tools. We think that neither of these positions reaches the question a researcher actually has at their desk on a Tuesday evening, looking at a draft that isn't working: should I use it for this, right now, and what happens to me if I do? That question cannot be answered in general, because the answer depends on what the task is for and on what the researcher is supposed to become by doing it.
 
@@ -63,7 +63,7 @@ The book stays at the level of principles and worked practice, on the grounds th
 
 ## Getting a copy
 
-Springer Nature published the book in December 2026. It's on [Springer Nature Link](https://link.springer.com/book/10.1007/978-3-032-41048-1) as an eBook (EPUB and PDF) and in softcover, and the code **SPRAUT** takes 20% off there for individual buyers. If your university subscribes to Springer's eBook collections you may already have access through your library; if not, ask the library to buy a copy.
+Springer Nature published the book in December 2026. It's on [Springer Nature Link](https://www.awin1.com/cread.php?awinmid=26429&awinaffid=3185758&campaign=author&ued=https%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F978-3-032-41048-1) (affiliate link) as an eBook (EPUB and PDF) and in softcover, and the code **SPRAUT** takes 20% off there for individual buyers. If your university subscribes to Springer's eBook collections you may already have access through your library; if not, ask the library to buy a copy.
 
 > Olivier, B., & Rowe, M. (2027). *Still yours: A doctoral researcher's guide to AI*. Springer Cham. https://doi.org/10.1007/978-3-032-41048-1
 
