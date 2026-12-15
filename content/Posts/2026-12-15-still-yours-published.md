@@ -21,7 +21,7 @@ related:
   - "[[Projects/still-yours]]"
   - "[[Posts/2026-08-17-ai-and-doctoral-supervision]]"
   - "[[Essays/research-harness-doctoral-ai]]"
-draft: true
+draft: false
 enableToc: true
 linkedin:
 socialImage: https://michael-rowe.github.io/home-michael/Media/still-yours-cover-flat.png
