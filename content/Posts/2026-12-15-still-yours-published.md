@@ -23,7 +23,7 @@ related:
   - "[[Essays/research-harness-doctoral-ai]]"
 draft: false
 enableToc: true
-linkedin:
+linkedin: 2026-12-15
 socialImage: https://michael-rowe.github.io/home-michael/Media/still-yours-cover-flat.png
 ---
 
