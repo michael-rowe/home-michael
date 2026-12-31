@@ -27,7 +27,7 @@ linkedin:
 
 *Path* is a CPD portfolio app that treats professional development as a case you build towards, not a record you keep. Pick a framework — a promotion, a fellowship, a regulator's CPD standard — and it maps your claims and evidence against it directly, showing you what's covered, what's thin, and the single highest-value thing to do next.
 
-I built the first prototype [over two weekends in June](Posts/2026-06-08-building-cpd-app) with Claude Code. Since then I've rebuilt it from scratch as a real, hosted web app, tested it with a couple of users, and use it regularly for my own development. It's still an alpha build but I've had a few people say it'd be useful more widely, so even though it's still early days, I've created a waiting list to see if there's any interest.
+I built the first prototype [over two weekends in May](Posts/2026-06-08-building-cpd-app) with Claude Code. Since then I've rebuilt it from scratch as a real, hosted web app, tested it with a couple of users, and use it regularly for my own development. It's still an alpha build but I've had a few people say it'd be useful more widely, so even though it's still early days, I've created a waiting list to see if there's any interest.
 
 ![[path_home.png|Path's CPD portfolio app home screen: active paths, a to-do list drawn from tasks across those paths, and recent activity.|580]]
 
